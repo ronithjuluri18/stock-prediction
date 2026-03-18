@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Data — large files not committed
+data/*.csv
+
+# Trained models — large files
+models/*.pkl
+models/*.keras
+models/*.h5
+
+# Keep screenshots and gitkeep files
+!screenshots/
+!data/.gitkeep
+!models/.gitkeep
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
